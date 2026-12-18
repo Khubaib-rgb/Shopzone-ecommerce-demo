@@ -47,19 +47,6 @@ ShopZone is a premium-feeling e-commerce **demo storefront**: a curated catalog 
 - **Typography:** elegant serif display headings paired with a clean sans for UI text
 - **Principles:** strong hierarchy, generous spacing, product imagery first, no visual noise
 
-## 🚀 Run it locally
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd Shopzone
-
-# 2. Open it in your browser
-#    Option A: just double-click index.html
-#    Option B: serve it with any static server, for example:
-npx serve .
-```
-
 ## 🌐 Deployment
 
 The site is hosted on **Netlify** and deployed straight from the repository: https://getshopzone.netlify.app
