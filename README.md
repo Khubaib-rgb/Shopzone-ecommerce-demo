@@ -51,14 +51,6 @@ ShopZone is a premium-feeling e-commerce **demo storefront**: a curated catalog 
 
 The site is hosted on **Netlify** and deployed straight from the repository: https://getshopzone.netlify.app
 
-## 🗺️ Roadmap
-
-- [ ] Product detail pages
-- [ ] Persistent cart and wishlist across sessions
-- [ ] Real checkout flow with a payment provider
-- [ ] Backend and database for products and orders
-- [ ] User accounts
-
 ## 👤 Author
 
 **Khubaib Ahmed** — Computer Science student at Alte University, Tbilisi 🇬🇪
