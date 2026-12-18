@@ -52,26 +52,13 @@ ShopZone is a premium-feeling e-commerce **demo storefront**: a curated catalog 
 ```bash
 # 1. Clone the repository
 git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+cd Shopzone
 
 # 2. Open it in your browser
 #    Option A: just double-click index.html
 #    Option B: serve it with any static server, for example:
 npx serve .
 ```
-
-## 📁 Project structure
-
-```text
-.
-├── index.html
-├── assets/            # logo and product imagery
-├── docs/
-│   └── screenshot.png # README preview
-└── README.md
-```
-
-> Update this tree to match your actual files (for example separate `style.css` and `app.js` if you have them).
 
 ## 🌐 Deployment
 
