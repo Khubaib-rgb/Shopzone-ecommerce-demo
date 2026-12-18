@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/shopzone-logo.png" alt="ShopZone logo" width="90" />
+<img src="LOGO.png" alt="Shopzone logo" width="90" />
 
-# SHOPZONE — Gold Edition
+# SHOPZONE – Gold Edition
 
 ### Objects with *presence.*
 
@@ -17,7 +17,7 @@ A black-and-gold storefront built around clarity, strong hierarchy and product-f
 <br />
 
 <a href="https://getshopzone.netlify.app">
-  <img src="docs/screenshot.png" alt="ShopZone — All products page with filters, wishlist and bag" width="900" />
+  <img src="website%20layout.jpg" alt="ShopZone – All products page with filters, wishlist and bag" width="900" />
 </a>
 
 **[→ Explore the live store](https://getshopzone.netlify.app)**
