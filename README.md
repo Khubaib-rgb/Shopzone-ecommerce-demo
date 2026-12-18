@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>
-  <img src="LOGO.png" alt="Shopzone logo" width="45" align="center" />
+  <img src="LOGO.png" alt="Shopzone logo" height="36" align="center" />
   &nbsp; SHOPZONE – Gold Edition
 </h1>
 
