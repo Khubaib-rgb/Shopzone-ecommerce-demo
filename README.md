@@ -1,38 +1,101 @@
-<h1><strong>SHOPZONE</strong></h1>
-<p align="center">
-  <h4><strong>A premium, luxury e-commerce interface built around high contrast, functional client-side mechanics, and product first UI design.</strong></h4>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+<img src="assets/shopzone-logo.png" alt="ShopZone logo" width="90" />
 
----
-<img width="938" height="408" alt="image" src="https://github.com/user-attachments/assets/5a25a168-b0e7-4081-971c-83167aeead98" />
+# SHOPZONE — Gold Edition
 
----
-## ✦ Key Highlights
+### Objects with *presence.*
 
-- **Dark/Gold Luxury System**: Engineered using standard layout grids, modern web typography and CSS custom properties for cohesive luxury branding.
-- **Client-Side Filtering**: Fast dynamic rendering that responds to real-time search queries, multi-category toggles, price range adjustments, rating thresholds, and availability flags.
-- **Off-Canvas Interactive Drawers**:
-  - **Shopping Bag Drawer**: Real-time counter updates, auto-calculated subtotals, and seamless slide-in transitions.
-  - **Wishlist Drawer**: Interface for bookmarked items.
----
+A black-and-gold storefront built around clarity, strong hierarchy and product-first interactions.
 
-## 🛠 Tech Stack & Architecture
+[![Live Demo](https://img.shields.io/badge/Live_Demo-getshopzone.netlify.app-D4AF37?style=for-the-badge&logo=netlify&logoColor=black)](https://getshopzone.netlify.app)
+![Status](https://img.shields.io/badge/status-demo_storefront-1a1a1a?style=for-the-badge&labelColor=D4AF37)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-- **Markup**: Semantic HTML5 (`<main>`, `<aside>`, `<section>`, `<header>`)
-- **Styling**: Vanilla CSS3 (Custom Properties, Flexbox, Grid, custom scrollbar styling)
-- **Scripting**: Modern ES6+ JavaScript (DOM Manipulation, Array transformation methods: `filter`, `sort`, `reduce`)
-- **Assets**: Inline Vector SVGs, Google Web Fonts, online images for collection.
+<br />
+
+<a href="https://getshopzone.netlify.app">
+  <img src="docs/screenshot.png" alt="ShopZone — All products page with filters, wishlist and bag" width="900" />
+</a>
+
+**[→ Explore the live store](https://getshopzone.netlify.app)**
+
+</div>
 
 ---
-## 📂 Project Structure
+
+## ✨ What is ShopZone?
+
+ShopZone is a premium-feeling e-commerce **demo storefront**: a curated catalog of electronics, apparel, home goods, accessories and beauty, wrapped in a restrained dark theme with gold accents. It focuses on the part of online shopping people actually touch: browsing, filtering, saving favourites and filling a bag.
+
+> **Heads up:** this is a portfolio/demo project. It does not take payments or place real orders, and the reviews are sample content.
+
+## 🛍️ Features
+
+| | |
+|---|---|
+| 🔍 **Instant search** | Search the catalog as you type, right from the header |
+| 🎛️ **Smart filters** | Category, price range slider, star rating, in-stock only, featured only |
+| ↕️ **Sorting** | Price low → high, high → low, highest rated |
+| ♡ **Wishlist** | Save items you love and find them again in a slide-out panel |
+| 👜 **Shopping bag** | Add to bag or buy now, with a live subtotal in a slide-out cart |
+| 🏷️ **Product details** | Category, rating, price, stock count and *Featured* badges on every card |
+| 💬 **Reviews & concierge** | Sample testimonials plus a contact/concierge section |
+| 📱 **Responsive** | Collapses to a mobile menu on smaller screens |
+
+## 🎨 Design
+
+- **Palette:** deep black surfaces with a warm gold accent
+- **Typography:** elegant serif display headings paired with a clean sans for UI text
+- **Principles:** strong hierarchy, generous spacing, product imagery first, no visual noise
+
+## 🚀 Run it locally
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd <your-repo-name>
+
+# 2. Open it in your browser
+#    Option A: just double-click index.html
+#    Option B: serve it with any static server, for example:
+npx serve .
+```
+
+## 📁 Project structure
 
 ```text
-├── index.html       
-├── style.css         
-└── script.js         
+.
+├── index.html
+├── assets/            # logo and product imagery
+├── docs/
+│   └── screenshot.png # README preview
+└── README.md
+```
+
+> Update this tree to match your actual files (for example separate `style.css` and `app.js` if you have them).
+
+## 🌐 Deployment
+
+The site is hosted on **Netlify** and deployed straight from the repository: https://getshopzone.netlify.app
+
+## 🗺️ Roadmap
+
+- [ ] Product detail pages
+- [ ] Persistent cart and wishlist across sessions
+- [ ] Real checkout flow with a payment provider
+- [ ] Backend and database for products and orders
+- [ ] User accounts
+
+## 👤 Author
+
+**Khubaib Ahmed** — Computer Science student at Alte University, Tbilisi 🇬🇪
+---
+
+<div align="center">
+
+If you like this project, a ⭐ on the repo is always appreciated.
+
+</div>
