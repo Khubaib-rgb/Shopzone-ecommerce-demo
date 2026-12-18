@@ -1,15 +1,6 @@
 <div align="center">
 
-<table>
-  <tr>
-    <td style="border: none; padding: 0;">
-      <img src="LOGO.png" alt="Shopzone logo" height="40" />
-    </td>
-    <td style="border: none; padding: 0 0 0 12px;">
-      <h1 style="margin: 0; border: none;">SHOPZONE – Gold Edition</h1>
-    </td>
-  </tr>
-</table>
+# SHOPZONE – Gold Edition
 
 ### Objects with *presence.*
 
